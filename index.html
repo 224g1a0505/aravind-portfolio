@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aravind Kumar B — Portfolio</title>
+  <meta name="description" content="Portfolio of Aravind Kumar B — Full Stack Developer, AI Enthusiast, ServiceNow Developer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Toast notification -->
+  <div id="toast" role="alert" aria-live="polite"></div>
+
+  <!-- Cursor glow -->
+  <div id="cursor-glow"></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Aravind Kumar B</a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#home"           class="nav-link active">Home</a></li>
+          <li><a href="#about"          class="nav-link">About</a></li>
+          <li><a href="#education"      class="nav-link">Education</a></li>
+          <li><a href="#skills"         class="nav-link">Skills</a></li>
+          <li><a href="#experience"     class="nav-link">Experience</a></li>
+          <li><a href="#projects"       class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#resume"         class="nav-link">Resume</a></li>
+          <li><a href="#contact"        class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero">
+      <!-- Animated particles background -->
+      <div class="hero-particles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+          <div class="hero-eyebrow reveal">
+            <span class="status-dot"></span>
+            Available for opportunities
+          </div>
+
+          <h1 class="reveal">
+            Hi, I'm<br>
+            <span class="name-gradient">Aravind Kumar B</span>
+          </h1>
+
+          <p class="role reveal">
+            <span class="role-prefix">{"role":</span>
+            <span class="typing-wrap">"<span id="typing" class="typing"></span>"</span>
+            <span class="role-suffix">}</span>
+          </p>
+
+          <p class="lead reveal">
+            Full Stack Developer &amp; AI enthusiast crafting scalable web apps and intelligent solutions.
+            Passionate about ServiceNow, clean code, and delivering impactful user-centered systems.
+          </p>
+
+          <div class="hero-ctas reveal">
+            <a href="https://drive.google.com/file/d/1TnhwBGTA7lzJt3RCUTPG0Ephl54tsvkQ/view?usp=sharing"
+               target="_blank" rel="noopener" class="btn primary magnetic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn outline magnetic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Let's Talk
+            </a>
+          </div>
+
+          <div class="socials reveal">
+            <a href="https://www.linkedin.com/in/aravind-kumar-bavanari-31b7b92bb/"
+               target="_blank" rel="noopener" aria-label="LinkedIn" class="icon-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4.98 3.5C4.98 4.605 4.105 5.48 3 5.48S1.02 4.605 1.02 3.5 1.895 1.52 3 1.52 4.98 2.395 4.98 3.5zM.5 8.5h5V23h-5V8.5zm8 0H13.15v2.1h.08c.72-1.21 2.54-3 5.67-3C23.2 7.6 24 10.2 24 14.14V23h-5.02v-7.5c0-2.21-.03-4.9-3.28-4.9-3.27 0-3.77 2.28-3.77 4.67V23H6.98V8.5H8.5z"/>
+              </svg>
+            </a>
+            <a href="https://github.com/224g1a0505"
+               target="_blank" rel="noopener" aria-label="GitHub" class="icon-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.95 3.19 9.14 7.61 10.61.56.1.76-.24.76-.53 0-.26-.01-.95-.01-1.87-3.09.67-3.74-.75-3.98-1.44-.13-.34-.7-1.44-1.2-1.73-.41-.23-1-.8-.01-.82.93-.02 1.6.86 1.82 1.22 1.06 1.78 2.75 1.27 3.43.97.11-.76.41-1.27.75-1.56-2.77-.32-5.68-1.39-5.68-6.17 0-1.36.49-2.48 1.29-3.36-.13-.32-.56-1.61.12-3.36 0 0 1.05-.34 3.44 1.28A11.8 11.8 0 0112 6.8c1.06.01 2.13.15 3.12.44 2.38-1.62 3.44-1.28 3.44-1.28.68 1.75.25 3.04.12 3.36.8.88 1.29 2 1.29 3.36 0 4.79-2.92 5.85-5.7 6.16.42.36.8 1.09.8 2.2 0 1.58-.01 2.86-.01 3.25 0 .29.2.64.77.53 4.42-1.48 7.61-5.66 7.61-10.61C23.25 5.48 18.27.5 12 .5z"/>
+              </svg>
+            </a>
+            <a href="mailto:aravindbavanari02@gmail.com" aria-label="Email" class="icon-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </a>
+            <a href="tel:+916281368489" aria-label="Phone" class="icon-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.1 1.18 2 2 0 012.08 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- HERO IMAGE -->
+        <div class="hero-image reveal">
+          <div class="profile-wrap">
+            <div class="profile-img-container">
+              <!-- Replace this src with your actual photo direct URL -->
+              <img
+                src="https://i.ibb.co/JRjB0Mg3/photo.jpg"
+                alt="Aravind Kumar B — profile photo"
+                class="profile-photo"
+                loading="eager"
+                onerror="this.onerror=null;this.style.display='none';this.nextElementSibling.style.display='flex';"
+              />
+              <div class="profile-fallback" aria-hidden="true" style="display:none;">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="fbg" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="#4facfe"/><stop offset="1" stop-color="#00f2fe"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="200" height="200" fill="url(#fbg)"/>
+                  <circle cx="100" cy="75" r="35" fill="rgba(255,255,255,0.9)"/>
+                  <ellipse cx="100" cy="165" rx="55" ry="35" fill="rgba(255,255,255,0.8)"/>
+                  <text x="100" y="82" text-anchor="middle" font-size="28" font-weight="800" fill="#031025">AKB</text>
+                </svg>
+              </div>
+            </div>
+            <div class="profile-chip chip-top">
+              <span class="chip-dot"></span> Open to Work
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Who I Am</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>I'm a dedicated <strong>Full Stack Developer</strong> and AI enthusiast with hands-on experience building web applications, automating workflows on ServiceNow, and crafting analytical dashboards. I enjoy solving problems end-to-end — from UX design to backend systems and data-driven insights.</p>
+            <p>Currently focused on creating reliable, maintainable software and exploring ML-powered user experiences that make a real difference. Always eager to learn and take on new challenges.</p>
+          </div>
+          <div class="stats reveal-stagger">
+            <div class="stat-card">
+              <h3>8.14</h3>
+              <p>CGPA</p>
+            </div>
+            <div class="stat-card">
+              <h3>3+</h3>
+              <p>Projects</p>
+            </div>
+            <div class="stat-card">
+              <h3>2</h3>
+              <p>Certifications</p>
+            </div>
+            <div class="stat-card">
+              <h3>2</h3>
+              <p>Internships</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-label">Education</div>
+        <h2 class="section-title">Academic Background</h2>
+        <div class="card reveal">
+          <div class="edu-card">
+            <div class="edu-icon" aria-hidden="true">🎓</div>
+            <div class="edu-body">
+              <h3>Srinivasa Ramanujan Institute of Technology</h3>
+              <p class="degree">B.Tech — Computer Science &amp; Engineering</p>
+              <p class="years">📅 2022 — 2026</p>
+              <span class="cgpa-badge">⭐ CGPA: 8.14</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-label">Technical Skills</div>
+        <h2 class="section-title">What I Work With</h2>
+        <div class="skills-grid reveal-stagger">
+
+          <div class="skill-card">
+            <div class="skill-card-icon" aria-hidden="true">💻</div>
+            <h4>Programming</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon" aria-hidden="true">🌐</div>
+            <h4>Web Dev</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">Flask</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon" aria-hidden="true">🛠️</div>
+            <h4>Tools</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">Jira</span>
+              <span class="skill-tag">Postman</span>
+              <span class="skill-tag">PyCharm</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon" aria-hidden="true">☁️</div>
+            <h4>Platforms</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Salesforce</span>
+              <span class="skill-tag">ServiceNow</span>
+              <span class="skill-tag">Camunda</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-icon" aria-hidden="true">📊</div>
+            <h4>Data &amp; Analytics</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Power BI</span>
+              <span class="skill-tag">Tableau</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">Grafana</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-label">Experience</div>
+        <h2 class="section-title">Work History</h2>
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">
+              <div class="timeline-dot-inner" aria-hidden="true">💼</div>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h4>Rupeek</h4>
+                <span class="timeline-badge current">Current</span>
+              </div>
+              <p class="role-title">Tech Support Intern</p>
+              <span class="period">📅 March 2026 – Present</span>
+              <p>Providing technical support and assisting in platform troubleshooting and process improvements for a leading fintech platform.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">
+              <div class="timeline-dot-inner" aria-hidden="true">🤖</div>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h4>Deccan AI</h4>
+              </div>
+              <p class="role-title">Operations Associate &amp; Prompt Review Intern</p>
+              <span class="period">📅 Feb 2026 – March 2026</span>
+              <p>Reviewed AI prompts and contributed to operations for AI-driven products, improving output quality and reliability.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-label">Projects</div>
+        <h2 class="section-title">What I've Built</h2>
+        <div class="projects-grid">
+
+          <div class="project-card reveal">
+            <div class="project-media">
+              <div class="project-media-bg" style="background:linear-gradient(135deg,#0d2b5e,#0a4a8a,#006ac0)"></div>
+              <div class="project-overlay"></div>
+              <span class="project-label">🏫 Campus Facility</span>
+              <div class="project-links-hover">
+                <a href="https://github.com/224g1a0505" target="_blank" rel="noopener" class="btn small ghost">GitHub</a>
+                <a href="#" class="btn small outline">Live</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h4>Campus Facility Management System</h4>
+              <p>Web application to manage facilities and requests across campus with integrated forms and automated workflows.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">JotForm</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal">
+            <div class="project-media">
+              <div class="project-media-bg" style="background:linear-gradient(135deg,#1a0a4e,#3b1fa0,#6438e0)"></div>
+              <div class="project-overlay"></div>
+              <span class="project-label">📚 EdOrg Management</span>
+              <div class="project-links-hover">
+                <a href="https://github.com/224g1a0505" target="_blank" rel="noopener" class="btn small ghost">GitHub</a>
+                <a href="#" class="btn small outline">Live</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h4>Educational Organization Management</h4>
+              <p>ServiceNow implementation to manage academic workflows using Flow Designer and custom app development.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">ServiceNow</span>
+                <span class="tech-tag">Flow Designer</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal">
+            <div class="project-media">
+              <div class="project-media-bg" style="background:linear-gradient(135deg,#0a3a2a,#0d6e54,#00c48a)"></div>
+              <div class="project-overlay"></div>
+              <span class="project-label">🧠 Stress Detection</span>
+              <div class="project-links-hover">
+                <a href="https://github.com/224g1a0505" target="_blank" rel="noopener" class="btn small ghost">GitHub</a>
+                <a href="#" class="btn small outline">Live</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h4>Smart Stress Detection &amp; Relief System</h4>
+              <p>ML model combined with image processing to detect stress levels and provide personalised relief recommendations.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">ML</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">Flask</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS ===================== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-label">Certifications</div>
+        <h2 class="section-title">Credentials</h2>
+        <div class="cert-grid">
+
+          <div class="cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">🏅</div>
+            <div class="cert-body">
+              <h4>ServiceNow Certified System Administrator</h4>
+              <p class="cert-issuer">ServiceNow · Official Certification</p>
+              <div class="cert-actions">
+                <a class="btn small ghost" href="#">View</a>
+                <a class="btn small outline" href="#">Download</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-card reveal">
+            <div class="cert-icon" aria-hidden="true">🏆</div>
+            <div class="cert-body">
+              <h4>ServiceNow Certified Application Developer</h4>
+              <p class="cert-issuer">ServiceNow · Official Certification</p>
+              <div class="cert-actions">
+                <a class="btn small ghost" href="#">View</a>
+                <a class="btn small outline" href="#">Download</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESUME ===================== -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-label">Resume</div>
+        <h2 class="section-title">My Resume</h2>
+
+        <!-- Embedded PDF preview -->
+        <div class="resume-frame-wrap reveal">
+          <iframe
+            class="resume-iframe"
+            src="https://drive.google.com/file/d/1TnhwBGTA7lzJt3RCUTPG0Ephl54tsvkQ/preview"
+            allow="autoplay"
+            title="Aravind Kumar B — Resume Preview"
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <div class="resume-actions-row reveal">
+          <a class="btn primary"
+             href="https://drive.google.com/uc?export=download&id=1TnhwBGTA7lzJt3RCUTPG0Ephl54tsvkQ"
+             target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download PDF
+          </a>
+          <a class="btn outline"
+             href="https://drive.google.com/file/d/1TnhwBGTA7lzJt3RCUTPG0Ephl54tsvkQ/view?usp=sharing"
+             target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Open in Drive
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-grid">
+
+          <form id="contactForm" class="card contact-form reveal" novalidate>
+            <div class="form-group">
+              <input id="fname" name="name" type="text" placeholder="Your Name" required autocomplete="name" />
+              <label for="fname">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input id="femail" name="email" type="email" placeholder="your@email.com" required autocomplete="email" />
+              <label for="femail">Email Address</label>
+            </div>
+            <div class="form-group">
+              <textarea id="fmessage" name="message" placeholder="Write your message…" rows="5" required></textarea>
+              <label for="fmessage">Message</label>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn primary" id="submitBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Send Message
+              </button>
+            </div>
+          </form>
+
+          <div class="contact-info-panel reveal">
+            <h4>Let's Connect</h4>
+            <p class="contact-intro">Feel free to reach out for collaborations, opportunities, or just a chat!</p>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.1 1.18 2 2 0 012.08 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+916281368489">+91 6281368489</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-label">Email</span>
+                <a href="mailto:aravindbavanari02@gmail.com">aravindbavanari02@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.605 4.105 5.48 3 5.48S1.02 4.605 1.02 3.5 1.895 1.52 3 1.52 4.98 2.395 4.98 3.5zM.5 8.5h5V23h-5V8.5zm8 0H13.15v2.1h.08c.72-1.21 2.54-3 5.67-3C23.2 7.6 24 10.2 24 14.14V23h-5.02v-7.5c0-2.21-.03-4.9-3.28-4.9-3.27 0-3.77 2.28-3.77 4.67V23H6.98V8.5H8.5z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/aravind-kumar-bavanari-31b7b92bb/" target="_blank" rel="noopener">aravind-kumar-bavanari</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.95 3.19 9.14 7.61 10.61.56.1.76-.24.76-.53 0-.26-.01-.95-.01-1.87-3.09.67-3.74-.75-3.98-1.44-.13-.34-.7-1.44-1.2-1.73-.41-.23-1-.8-.01-.82.93-.02 1.6.86 1.82 1.22 1.06 1.78 2.75 1.27 3.43.97.11-.76.41-1.27.75-1.56-2.77-.32-5.68-1.39-5.68-6.17 0-1.36.49-2.48 1.29-3.36-.13-.32-.56-1.61.12-3.36 0 0 1.05-.34 3.44 1.28A11.8 11.8 0 0112 6.8c1.06.01 2.13.15 3.12.44 2.38-1.62 3.44-1.28 3.44-1.28.68 1.75.25 3.04.12 3.36.8.88 1.29 2 1.29 3.36 0 4.79-2.92 5.85-5.7 6.16.42.36.8 1.09.8 2.2 0 1.58-.01 2.86-.01 3.25 0 .29.2.64.77.53 4.42-1.48 7.61-5.66 7.61-10.61C23.25 5.48 18.27.5 12 .5z"/></svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/224g1a0505" target="_blank" rel="noopener">224g1a0505</a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a href="#home" class="logo footer-logo">Aravind Kumar B</a>
+        <p>Building the future, one line at a time.</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/aravind-kumar-bavanari-31b7b92bb/" target="_blank" rel="noopener" aria-label="LinkedIn" class="icon-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.605 4.105 5.48 3 5.48S1.02 4.605 1.02 3.5 1.895 1.52 3 1.52 4.98 2.395 4.98 3.5zM.5 8.5h5V23h-5V8.5zm8 0H13.15v2.1h.08c.72-1.21 2.54-3 5.67-3C23.2 7.6 24 10.2 24 14.14V23h-5.02v-7.5c0-2.21-.03-4.9-3.28-4.9-3.27 0-3.77 2.28-3.77 4.67V23H6.98V8.5H8.5z"/></svg>
+          </a>
+          <a href="https://github.com/224g1a0505" target="_blank" rel="noopener" aria-label="GitHub" class="icon-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.95 3.19 9.14 7.61 10.61.56.1.76-.24.76-.53 0-.26-.01-.95-.01-1.87-3.09.67-3.74-.75-3.98-1.44-.13-.34-.7-1.44-1.2-1.73-.41-.23-1-.8-.01-.82.93-.02 1.6.86 1.82 1.22 1.06 1.78 2.75 1.27 3.43.97.11-.76.41-1.27.75-1.56-2.77-.32-5.68-1.39-5.68-6.17 0-1.36.49-2.48 1.29-3.36-.13-.32-.56-1.61.12-3.36 0 0 1.05-.34 3.44 1.28A11.8 11.8 0 0112 6.8c1.06.01 2.13.15 3.12.44 2.38-1.62 3.44-1.28 3.44-1.28.68 1.75.25 3.04.12 3.36.8.88 1.29 2 1.29 3.36 0 4.79-2.92 5.85-5.7 6.16.42.36.8 1.09.8 2.2 0 1.58-.01 2.86-.01 3.25 0 .29.2.64.77.53 4.42-1.48 7.61-5.66 7.61-10.61C23.25 5.48 18.27.5 12 .5z"/></svg>
+          </a>
+          <a href="mailto:aravindbavanari02@gmail.com" aria-label="Email" class="icon-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+        <p class="footer-copy">© 2026 Aravind Kumar B. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
